@@ -6,7 +6,7 @@ const api = axios.create({
     import.meta.env.VITE_API_BASE_URL ||
     (import.meta.env.DEV
       ? "http://127.0.0.1:8000"
-      : "https://codesphere-backend-upxh.onrender.com"),
+      : "https://codelens-mywb.onrender.com"),
 });
 
 api.interceptors.request.use(async (config) => {
