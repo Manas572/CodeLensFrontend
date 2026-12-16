@@ -8,6 +8,7 @@ import Account from './pages/Account';
 import ServerError from './Components/ServerError';
 import ErrorPage from './pages/Errorpage';
 import ErrorBoundary from './Components/ErrorBoundary';
+import NotFound from './Components/NotFound';
 
 function App() {
   const [serverError, setServerError] = useState(null);
@@ -50,6 +51,7 @@ function App() {
         <Route path="/auth/:pathname" element={<Auth />} />
         <Route path="/account" element={<Account />} />
         <Route path="/account/:pathname" element={<Account />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </ErrorBoundary>
   );
